@@ -1,0 +1,6 @@
+Time_s,Joint1_deg,Joint2_deg,Joint3_deg,Joint4_deg,Robot_State
+0,0,0,0,0,Home
+0.5,0,15,-10,10,Moving toward target
+1,0,35,-30,20,Target position
+1.5,0,25,-20,10,Moving toward final position
+2,0,10,-5,0,Final safe position
