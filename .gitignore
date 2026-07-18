@@ -1,3 +1,6 @@
+# Local non-submission archive
+99_Not_For_Submission/
+
 # SolidWorks temporary and lock files
 ~$*
 *.tmp
@@ -14,3 +17,4 @@ Desktop.ini
 
 # Archives used only for transfer
 *.rar
+*.zip

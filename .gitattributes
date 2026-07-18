@@ -1,0 +1,13 @@
+*.SLDASM binary
+*.SLDPRT binary
+*.STEP binary
+*.stp binary
+*.slx binary
+*.fig binary
+*.docx binary
+*.pdf binary
+*.pptx binary
+*.avi binary
+*.png binary
+*.jpg binary
+*.jpeg binary
