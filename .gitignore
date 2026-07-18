@@ -1,0 +1,16 @@
+# SolidWorks temporary and lock files
+~$*
+*.tmp
+*.bak
+
+# MATLAB/Simulink temporary files
+slprj/
+*.autosave
+*.asv
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Archives used only for transfer
+*.rar
